@@ -1,0 +1,117 @@
+.favorite{
+    background-color: rgb(0, 0, 0);
+    height: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-direction: row;
+    box-shadow: 0px 5px 8px 1px rgb(158, 155, 155);
+}
+.ANYA{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 48px;
+    font-weight: 100;
+    color: rgb(212, 210, 210);
+}
+ul{
+    display: flex;
+    width: 100;
+    flex-direction: row;
+    justify-content: flex-end;
+    position: sticky;
+    top: 0;
+    background-color: rgb(241, 238, 238);
+    box-shadow: 0px 3px 6px 1px rgb(165, 162, 162);
+}
+li{
+    list-style-type: none;
+    margin: 15px;
+    font-size: 20px;
+    font-weight: 100px;
+    color: rgb(36, 35, 35);
+}
+h2{
+    text-align: center;
+    margin-top: 50px 0px;
+    font-size: 50px;
+    font-weight: 100px;
+    color: rgb(40, 40, 41);
+}
+.section img{
+    width: 220px;
+    height: 220px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+.sections{
+    display: flex;
+    flex-direction: row;
+    justify-content:space-between;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+h3{
+    text-align: center;
+    font-size: 30px;
+    font-weight: 100;
+}
+.section{
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 9px 1px rgb(51, 50, 50);
+    background-color: rgb(247, 244, 244);
+}
+.book img{
+    width: 220px;
+    height: 220px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+.books{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+.book{
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 9px 1px rgb(51, 49, 49);
+    background-color: rgb(247, 247, 248);
+}
+.black img{
+    width: 220px;
+    height: 220px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+.blacks{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+.black{
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 9px 1px rgb(51, 50, 50);
+    background-color: rgb(247, 247, 248);
+}
+button{
+    display: block;
+    margin: auto;
+    padding: 10px 20px;
+    border-radius: 10px;
+    background-color: rgb(235, 211, 107);
+    box-shadow: 0px 4px 9px 1px rgb(83, 83, 83);
+    font-size: 15px;
+}
+button:hover{
+    background-color: rgb(214, 194, 9);
+    box-shadow: 0px 2px 8px 1px rgb(196, 192, 192);
+}
+a{
+    text-decoration-line: none;
+    color: rgb(27, 27, 27);
+}
